@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 @theme {
+  --shadow-card: 0 1px 2px rgba(21,35,29,.04), 0 12px 32px -12px rgba(21,35,29,.18);
   --color-ink: #15231D;
   --color-pine: #0F4D3C;
   --color-pine-deep: #0A3A2D;
